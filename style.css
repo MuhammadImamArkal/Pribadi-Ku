@@ -1,109 +1,142 @@
-.logo {
-    height: 50px;
-    width: 50px;
+body {
+    background-color: #ebee38;
+    background-image: url(dino.png);
+    background-blend-mode:color-burn;
+    background-size: 30.0rem 30.0rem;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
-body {
-    background-color: #180e46;
+/*pemanggilan berdasar class harus diawali titik ".", id dengan tagar "#"*/
+.logo {
+    height: 3.0rem;
+    width: 3.0rem;
 }
 
 .latarPersegi {
-    background: linear-gradient(to right, rgba(175, 223, 121, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
-    padding: 5px; /* Jarak antara teks dan tepi kotak */
+    background: linear-gradient(to right, rgb(7, 82, 9), transparent);
+ /* Jarak antara teks dan tepi kotak */
+    padding: 5px;
 }
 
 h1 {
     line-height: 0.8;
+ /*JIka pada perangkat user tidak tersedia font pertama, maka akan dipakai font berikutnya, dst*/   
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
 .h1-atas {
-    font-family: Arial, Helvetica, Verdana; /*Jika pada perangkat user tidak tersedia font yang satu, maka kedua pilihan siap menjadi cadangan*/
-    font-size: 36px;
-    font-weight: 900; /*700 untuk Bold standar atau bisa juga 'Bold', maks. 900*/
+    font-size: 3.0rem;
+ /*700 untuk Bold standar atau bisa juga 'Bold', maks. 900*/
+    font-weight: 900;
     font-style: Italic;
-    color: #FFFFFF;
+    color: #ffffff;
 }
 
 .h1-bawah {
-    font-family: Arial, Helvetica, Verdana;
-    font-size: 18px;
+    font-size: 1.5rem;
     font-weight: 900;
     font-style: Italic;
-    color: #303331;
+    color: #b8a3a3;
 }
 
 h2 {
     text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 22px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.3rem;
     font-weight: Bold;
     font-style: italic;
-    color: #FFFFFF;
+    color: #000000;
 }
 
 h3 {
     text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.1rem;
     font-weight: Bold;
     font-style: italic;
-    color: #FFFFFF;
+    color: #000000;
 }
 
-.form-bbm { /*pemanggilan berdasar class harus diawali titik "."*/
-  width: 100%;
-  max-width: 90%;
+.form-bbm {
+  width: 70%;
   line-height: 0.8;
   text-align: center;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: bold;
   font-style: italic;
-  color: #000000;
+  color: #ffffff;
+  /*membuat rata tengah*/
   margin: 0 auto;
   padding: 20px;
-  background-color: #b7eb7c;
-  border: 1px solid #ccc;
-  border-radius: 8px; /* Membuat sudut form menjadi tumpul */
-  box-shadow: 0 4px 6px rgb(255, 255, 255);
+  background-color: #494b47;
+  border: 2px solid #161515;
+  /* Membuat sudut form menjadi tumpul */
+  border-radius: 8px;
+  box-shadow: 0 0 25px rgb(15, 15, 15);
+}
+
+#jenisBBM {
+    width: 50%;
+    padding: 3px;
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 15px rgba(245, 244, 244, 0.288);
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 700;
+}
+
+#nominal {
+    width: 50%;
+    padding: 3px;
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 15px rgba(245, 244, 244, 0.288);
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 700;
 }
 
 .harga-liter {
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
+    font-size: 1.2rem;
     font-weight: 900;
     font-style: italic;
-    color: #d41e1e;
+    color: #4fdb4f;
 }
 
 .liter-dapat {
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
+    font-size: 1.2rem;
     font-weight: 900;
     font-style: italic;
-    color: #852525;
+    color: #38e732;
 }
 
 .watermark-bawah {
     line-height: 0;
-    font-family: Arial, Helvetica, Verdana; 
-    font-size: 90px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-size: 3.0rem;
     font-weight: 900;
     font-style: Italic;
-    color: #ffffff1a;
+    color: #08080869;
     position: fixed;
-    bottom: 0px;
-    right: 250px;
-    z-index: 1;
+    bottom: 10px;
+    right: 100px;
+    z-index: -1;
 }
 
 .logo-fiks {
     position: fixed;
-    bottom: 25px;
-    right: 25px;
-    width:250px;
-    height: 250px;
-    z-index: 1;
-    opacity: 0.3;
+    bottom: 30px;
+    right: 10px;
+    width:5.0rem;
+    height: 5.0rem;
+    z-index: -1;
+    opacity: 0.5;
 }

@@ -1,27 +1,54 @@
-// untuk harga jenis BBM
-const selectJenisBBM = document.getElementById('jenisBBM'); //mengambil isi dari option select
-const hargaSpan = document.getElementById('harga-jenisBBM'); //mengambil span dari id
+console.log("Test Script");
+alert("Hai, selamat bersimulasi!");
 
-let hargaBBM = 0; //diletak di luar agar dapat di hoisting oleh function yang lain
+//UNTUK HARGA JENIS BBM
 
-selectJenisBBM.addEventListener('change', function() { //mengambil tindakan spesifik dari 'jenis bbm' melalui variabel 'selectJenisBBM'. Pada addEventListener "change" untuk optionselect
-    const selectedOption = this.options[this.selectedIndex]; //mengambil elemen option yang dipilih oleh user
+//mengambil isi dari option select
+const selectJenisBBM = document.getElementById('jenisBBM');
 
-    hargaBBM = selectedOption.getAttribute('data-price'); //mengambil secara spesifik atribut dari selected option
+//mengambil span dari id
+const hargaSpan = document.getElementById('harga-jenisBBM');
 
-    hargaSpan.textContent =
-        'Rp ' + Number(hargaBBM).toLocaleString('id-ID'); //memastikan output dalam number dan menjadikannya sesuai standar negara yang diinput (mis. Rupiah Indonesia)
+//diletak di luar agar dapat di hoisting oleh function yang lain
+let hargaBBM = 0;
+
+//mengambil tindakan spesifik dari 'jenis bbm' melalui variabel 'selectJenisBBM'. Pada addEventListener "change" untuk optionselect
+selectJenisBBM.addEventListener('change', function() {
+
+ //mengambil elemen option yang dipilih oleh user
+    const selectedOption = this.options[this.selectedIndex];
+
+ //mengambil secara spesifik atribut dari selected option
+    hargaBBM = selectedOption.getAttribute('data-price');
+
+ //memastikan output dalam number dan menjadikannya sesuai standar negara yang diinput (mis. Rupiah Indonesia)    
+    hargaSpan.textContent = 'Rp ' + Number(hargaBBM).toLocaleString('id-ID');
 });
 
 
-// untuk jumlah liter
-const nominal = document.getElementById('nominal'); //mengambil nilai dari input
-const jumlahLiterSpan = document.getElementById('jumlahLiter'); //mengambil span dari id
+
+//UNTUK JUMLAH LITER
+
+//mengambil nilai dari input
+const nominal = document.getElementById('nominal');
+
+//mengambil span dari id
+const jumlahLiterSpan = document.getElementById('jumlahLiter');
 
 nominal.addEventListener('input', function() {
-    const totalPengisian = Number(nominal.value); //mengambil nilai yang diinput dari input html, dan merubahnya dari string menjadi number
+
+    //mengambil nilai yang diinput dari input html, dan merubahnya dari string menjadi number
+    const totalPengisian = Number(nominal.value);
+
+    if (hargaBBM === 0 && totalPengisian !== "") {
+
+        nominal.value = "";
+        
+        alert("Harap pilih Jenis BBM dahulu");
+        
+        return;};
+
     const jumlahLiter = totalPengisian / Number(hargaBBM);
 
-    jumlahLiterSpan.textContent =
-        jumlahLiter.toLocaleString('id-ID');
+    jumlahLiterSpan.textContent = jumlahLiter.toLocaleString('id-ID');
 });

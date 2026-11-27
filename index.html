@@ -18,31 +18,36 @@
         </div>
 
         <h2>
-            Selamat datang di webAPP FOSSILChem
-            <br>Sekarang Kamu bisa simulasi perhitungan BBM Kamu disini!
+            Selamat datang di webAPP FOSSILChem!
         </h2>
 
         <h3>
-            Pertama, pilih dahulu jenis bahan bakar Kamu
-            <br>Kemudian, Isi nominal yang Kamu Inginkan!
+            Punya uang pas-pasan waktu mau isi BBM?
+            <br>Sekarang, Kamu bisa simulasi perhitungan BBM Kamu disini!
+            <br>
+            <br>Pertama, pilih dahulu jenis bahan bakar Kamu, lalu Isi nominal sesuai dengan kebutuhan Kamu!
         </h3>
 
         <form class="form-bbm">
 
-            <label for="jenisBBM">Pilih Jenis Bahan Bakar Anda :</label>
+            <label for="jenisBBM">Pilih Jenis BBM Kamu :</label>
             <select id="jenisBBM" name="jenisBBM">
-                <option value="" data-price="0">Pilih jenis BBM</option>
-                <option value="bbmA" data-price="12000">FOSMikro - Rp. 12.000</option>
-                <option value="bbmB" data-price="16000">FOSMakro - Rp. 16.000</option>
-                <option value="bbmC" data-price="6500">FOSDiesel - Rp. 6.500</option>
+                <option value="" data-price="0">Pilih jenis BBM disini</option>
+                <option value="bbmA" data-price="10000">FOSMikro - Rp. 10.000</option>
+                <option value="bbmB" data-price="7000">FOSMiksel - Rp. 7.000</option>
+                <option value="bbmC" data-price="16000">FOSMid - Rp. 16.000</option>
+                <option value="bbmD" data-price="19000">FOSMidreen - Rp. 19.000</option>
+                <option value="bbmE" data-price="20000">FOSMakro - Rp. 20.000</option>
+                <option value="bbmF" data-price="24000">FOSMidsel - Rp. 24.000</option>
+                <option value="bbmG" data-price="25000">FOSMaksel - Rp. 25.000</option>
             </select>
 
-            <p class="harga-liter">Harga per liter : <span id="harga-jenisBBM">Rp 0</span></p>
+            <p class="harga-liter">Harga per-liter : <span id="harga-jenisBBM">Rp 0</span></p>
 
-            <label for="nominal">Masukkan nominal pengisian BBM Anda :</label>
-            <input type="number" id="nominal" name="nominal" min="5000" max="1000000" step="500" placeholder="Nominal">
+            <label for="nominal">Masukkan nominal uang untuk pengisian BBM Kamu :</label>
+            <input type="number" id="nominal" name="nominal" min="5000" max="5000000" step="5000" placeholder="Masukkan Nominal Pengisian BBM Kamu disini">
 
-            <p class="liter-dapat">Kamu dapat mengisi sebanyak : <span id="jumlahLiter">0 </span> Liter</p>
+            <p class="liter-dapat">Kamu dapat mengisi BBM sebanyak : <span id="jumlahLiter">0 </span> Liter</p>
 
         </form>
 
