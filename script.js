@@ -50,5 +50,8 @@ nominal.addEventListener('input', function() {
 
     const jumlahLiter = totalPengisian / Number(hargaBBM);
 
-    jumlahLiterSpan.textContent = jumlahLiter.toLocaleString('id-ID');
+    //menjadikan digit desimal dalam hasil tidak lebih dari 2
+    const literFix = jumlahLiter.toFixed(2);
+
+    jumlahLiterSpan.textContent = literFix.toLocaleString('id-ID');
 });
